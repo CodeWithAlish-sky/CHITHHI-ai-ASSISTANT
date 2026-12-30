@@ -1,0 +1,13 @@
+openai>=3,<4
+streamlit>=1.60,<2
+python-dotenv>=1.0
+ddgs>=9
+pypdf>=6
+mcp>=2,<3
+pytest>=8
+gTTS>=2.5
+edge-tts>=7
+pyttsx3>=2.99
+vosk>=0.3.45
+openpyxl>=3.1
+python-docx>=1.2
