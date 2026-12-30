@@ -5,6 +5,12 @@ import os
 
 import streamlit as st
 
+try:
+    for k, v in st.secrets.items():
+        if isinstance(v, str): os.environ[k] = v
+except Exception:
+    pass
+
 from assistant import memory, rag
 from assistant.agent import run_agent
 from assistant.config import env
